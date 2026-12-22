@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dhiraj Choudhari | Web Security & VAPT</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#060e14;color:#f1f7fa;font:16px/1.6 "Segoe UI",Arial,sans-serif;--mint:#51f8be;--line:#223740}header,section,footer,.stats{width:min(1140px,89%);margin:auto}
+header,nav,footer,.links,.tags{display:flex;align-items:center;gap:23px;flex-wrap:wrap}header,footer{justify-content:space-between;padding:24px 0}header{border-bottom:1px solid var(--line)}a{color:inherit;text-decoration:none}a:hover,span,b,small,summary:hover{color:var(--mint)}
+nav,footer,.links{font-size:14px}strong,small,.tags,b,.prompt,.status{font:600 13px/1.6 Consolas,monospace;letter-spacing:.05em}strong{font-size:18px}small,.tags,.status{text-transform:uppercase}small:before{content:'// ';opacity:.8}
+.btn,.outline{padding:11px 21px;border:1px solid var(--mint);border-radius:5px;font-weight:600}.btn,.outline:hover{background:var(--mint);color:#061614}.btn:hover{background:#aeffe4;color:#061614}.outline{color:var(--mint)}
+.hero{background:radial-gradient(ellipse at 75% 47%,#0a413b77,transparent 45%),linear-gradient(#17374233 1px,transparent 1px),linear-gradient(90deg,#17374233 1px,transparent 1px);background-size:auto,48px 48px,48px 48px}
+section{padding:70px 0;border-bottom:1px solid var(--line)}#home{display:grid;grid-template-columns:58% 42%;align-items:center;border:0}
+h1,h2,h3{line-height:1.06;letter-spacing:-.045em;margin:16px 0}h1{font-size:clamp(48px,7.3vw,96px);font-weight:850;text-transform:uppercase;line-height:.94}h2{font-size:clamp(32px,4vw,48px);margin:10px 0 30px}h3{font-size:23px;letter-spacing:-.02em}p{color:#c4d4df;max-width:660px}.role{font-size:clamp(18px,2vw,25px);font-weight:600;margin-top:24px}#home p{max-width:515px}
+.tags{gap:9px;font-size:12px;margin:23px 0 31px}.tags span{padding:4px 10px;background:#0b2625;border:1px solid #1c544a;border-radius:4px}.prompt:after{content:'_';color:var(--mint);animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+figure{margin:0;text-align:center}svg{width:100%;max-width:440px;display:block;margin:auto}.scan{animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.status{color:#b7fbe7;font-size:12px}
+.stats,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stats,article,details{background:#0b171f;border:1px solid var(--line);border-radius:9px}.stats{padding:22px;text-align:center;color:#c4d4df}.stats b{display:block;font-size:22px}.stats div+div{border-left:1px solid var(--line)}
+article{padding:24px}article p{margin-bottom:0}details{margin:12px 0;padding:0 24px}details[open],article:hover{border-color:#328575}summary{list-style:none;display:flex;align-items:center;gap:20px;cursor:pointer;padding:22px 0;font-size:20px;font-weight:600}summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var(--mint)}details[open] summary:after{content:'−'}em{font:14px system-ui;color:#b9cfda;margin-left:auto}details p{margin:0 0 24px 37px}#about,#certifications{display:grid;grid-template-columns:40% 60%}#about p{margin:0 0 15px}#contact{text-align:center}#contact .links{justify-content:center}
+@media(max-width:860px){header{gap:15px}nav{gap:14px;font-size:13px}nav .outline{padding:5px 10px}#home,#about,#certifications,.cards{grid-template-columns:1fr}section{padding:45px 0}figure{margin:30px auto 0;width:min(100%,320px)}h1{font-size:clamp(38px,13.3vw,90px)}summary{flex-wrap:wrap;gap:10px;font-size:16px}summary:after{margin-left:auto}em{order:4;width:100%}details{padding:0 14px}details p{margin-left:0}.stats{font-size:12px;gap:4px;padding:15px 4px}.stats b{font-size:17px}.links{gap:13px}.btn,.outline{padding:10px 14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+body{isolation:isolate}#rain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}#motion{font:12px Consolas,monospace;color:#a4ffcc;background:#071b13;border:1px solid #286247;border-radius:5px;cursor:pointer;padding:8px 11px}#motion:hover{border-color:#51f8be}.hero{background-image:radial-gradient(ellipse at 75% 47%,#07582c55,transparent 50%),linear-gradient(#17374222 1px,transparent 1px),linear-gradient(90deg,#17374222 1px,transparent 1px)}h1,p,.role,nav,footer,h2,.prompt{text-shadow:0 1px 5px #020c08,0 0 10px #020c08}@media(max-width:860px){#rain{opacity:.68}header{gap:10px}nav{order:3;width:100%}}</style><body id="top"><canvas id="rain" aria-hidden="true"></canvas><header><strong><span>[DC]</span> SECURITY</strong><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#certifications">Certs</a><a class="outline" href="#contact">Hire me</a></nav><button type="button" id="motion">Pause background</button></header>
+<main><div class="hero"><section id="home"><div><div class="prompt"><span>dhiraj@kali:~$</span> whoami</div><h1>Dhiraj<br><span>Choudhari</span></h1><div class="role">Web Application Security <span>//</span> VAPT</div>
+<p>I use Burp Suite to study how web applications handle user input and sign-ins. My lab notes cover what I observed, why it matters and how I would fix it.</p>
+<div class="tags"><span>OWASP Top 10</span><span>Burp Suite</span><span>Kali Linux</span></div><div class="links"><a class="btn" href="#work">View projects ↓</a><a class="outline" href="#contact">Contact me</a></div></div>
+<figure><svg viewBox="-195 -195 390 390" aria-hidden="true" fill="none" stroke="#45edba"><defs><radialGradient id="glow"><stop stop-color="#194844"/><stop offset="1" stop-color="#08191e"/></radialGradient></defs>
+<circle r="179" stroke-opacity=".25"/><circle r="166" stroke-opacity=".4"/><g class="scan"><path transform="rotate(0)" d="M0 -158v13"/><path transform="rotate(3)" d="M0 -158v4"/><path transform="rotate(6)" d="M0 -158v4"/><path transform="rotate(9)" d="M0 -158v4"/><path transform="rotate(12)" d="M0 -158v4"/><path transform="rotate(15)" d="M0 -158v4"/><path transform="rotate(18)" d="M0 -158v4"/><path transform="rotate(21)" d="M0 -158v4"/><path transform="rotate(24)" d="M0 -158v4"/><path transform="rotate(27)" d="M0 -158v4"/><path transform="rotate(30)" d="M0 -158v13"/><path transform="rotate(33)" d="M0 -158v4"/><path transform="rotate(36)" d="M0 -158v4"/><path transform="rotate(39)" d="M0 -158v4"/><path transform="rotate(42)" d="M0 -158v4"/><path transform="rotate(45)" d="M0 -158v4"/><path transform="rotate(48)" d="M0 -158v4"/><path transform="rotate(51)" d="M0 -158v4"/><path transform="rotate(54)" d="M0 -158v4"/><path transform="rotate(57)" d="M0 -158v4"/><path transform="rotate(60)" d="M0 -158v13"/><path transform="rotate(63)" d="M0 -158v4"/><path transform="rotate(66)" d="M0 -158v4"/><path transform="rotate(69)" d="M0 -158v4"/><path transform="rotate(72)" d="M0 -158v4"/><path transform="rotate(75)" d="M0 -158v4"/><path transform="rotate(78)" d="M0 -158v4"/><path transform="rotate(81)" d="M0 -158v4"/><path transform="rotate(84)" d="M0 -158v4"/><path transform="rotate(87)" d="M0 -158v4"/><path transform="rotate(90)" d="M0 -158v13"/><path transform="rotate(93)" d="M0 -158v4"/><path transform="rotate(96)" d="M0 -158v4"/><path transform="rotate(99)" d="M0 -158v4"/><path transform="rotate(102)" d="M0 -158v4"/><path transform="rotate(105)" d="M0 -158v4"/><path transform="rotate(108)" d="M0 -158v4"/><path transform="rotate(111)" d="M0 -158v4"/><path transform="rotate(114)" d="M0 -158v4"/><path transform="rotate(117)" d="M0 -158v4"/><path transform="rotate(120)" d="M0 -158v13"/><path transform="rotate(123)" d="M0 -158v4"/><path transform="rotate(126)" d="M0 -158v4"/><path transform="rotate(129)" d="M0 -158v4"/><path transform="rotate(132)" d="M0 -158v4"/><path transform="rotate(135)" d="M0 -158v4"/><path transform="rotate(138)" d="M0 -158v4"/><path transform="rotate(141)" d="M0 -158v4"/><path transform="rotate(144)" d="M0 -158v4"/><path transform="rotate(147)" d="M0 -158v4"/><path transform="rotate(150)" d="M0 -158v13"/><path transform="rotate(153)" d="M0 -158v4"/><path transform="rotate(156)" d="M0 -158v4"/><path transform="rotate(159)" d="M0 -158v4"/><path transform="rotate(162)" d="M0 -158v4"/><path transform="rotate(165)" d="M0 -158v4"/><path transform="rotate(168)" d="M0 -158v4"/><path transform="rotate(171)" d="M0 -158v4"/><path transform="rotate(174)" d="M0 -158v4"/><path transform="rotate(177)" d="M0 -158v4"/><path transform="rotate(180)" d="M0 -158v13"/><path transform="rotate(183)" d="M0 -158v4"/><path transform="rotate(186)" d="M0 -158v4"/><path transform="rotate(189)" d="M0 -158v4"/><path transform="rotate(192)" d="M0 -158v4"/><path transform="rotate(195)" d="M0 -158v4"/><path transform="rotate(198)" d="M0 -158v4"/><path transform="rotate(201)" d="M0 -158v4"/><path transform="rotate(204)" d="M0 -158v4"/><path transform="rotate(207)" d="M0 -158v4"/><path transform="rotate(210)" d="M0 -158v13"/><path transform="rotate(213)" d="M0 -158v4"/><path transform="rotate(216)" d="M0 -158v4"/><path transform="rotate(219)" d="M0 -158v4"/><path transform="rotate(222)" d="M0 -158v4"/><path transform="rotate(225)" d="M0 -158v4"/><path transform="rotate(228)" d="M0 -158v4"/><path transform="rotate(231)" d="M0 -158v4"/><path transform="rotate(234)" d="M0 -158v4"/><path transform="rotate(237)" d="M0 -158v4"/><path transform="rotate(240)" d="M0 -158v13"/><path transform="rotate(243)" d="M0 -158v4"/><path transform="rotate(246)" d="M0 -158v4"/><path transform="rotate(249)" d="M0 -158v4"/><path transform="rotate(252)" d="M0 -158v4"/><path transform="rotate(255)" d="M0 -158v4"/><path transform="rotate(258)" d="M0 -158v4"/><path transform="rotate(261)" d="M0 -158v4"/><path transform="rotate(264)" d="M0 -158v4"/><path transform="rotate(267)" d="M0 -158v4"/><path transform="rotate(270)" d="M0 -158v13"/><path transform="rotate(273)" d="M0 -158v4"/><path transform="rotate(276)" d="M0 -158v4"/><path transform="rotate(279)" d="M0 -158v4"/><path transform="rotate(282)" d="M0 -158v4"/><path transform="rotate(285)" d="M0 -158v4"/><path transform="rotate(288)" d="M0 -158v4"/><path transform="rotate(291)" d="M0 -158v4"/><path transform="rotate(294)" d="M0 -158v4"/><path transform="rotate(297)" d="M0 -158v4"/><path transform="rotate(300)" d="M0 -158v13"/><path transform="rotate(303)" d="M0 -158v4"/><path transform="rotate(306)" d="M0 -158v4"/><path transform="rotate(309)" d="M0 -158v4"/><path transform="rotate(312)" d="M0 -158v4"/><path transform="rotate(315)" d="M0 -158v4"/><path transform="rotate(318)" d="M0 -158v4"/><path transform="rotate(321)" d="M0 -158v4"/><path transform="rotate(324)" d="M0 -158v4"/><path transform="rotate(327)" d="M0 -158v4"/><path transform="rotate(330)" d="M0 -158v13"/><path transform="rotate(333)" d="M0 -158v4"/><path transform="rotate(336)" d="M0 -158v4"/><path transform="rotate(339)" d="M0 -158v4"/><path transform="rotate(342)" d="M0 -158v4"/><path transform="rotate(345)" d="M0 -158v4"/><path transform="rotate(348)" d="M0 -158v4"/><path transform="rotate(351)" d="M0 -158v4"/><path transform="rotate(354)" d="M0 -158v4"/><path transform="rotate(357)" d="M0 -158v4"/><circle r="179" stroke-width="3" stroke-dasharray="90 472"/><circle cx="179" r="5" fill="#8affde"/></g>
+<circle r="136" fill="url(#glow)" stroke-opacity=".5"/><path d="M0 -103L90 -69V-10Q89 63 0 111Q-89 63 -90 -10V-69Z" stroke-width="2"/><path d="M0 -93L81 -62V-10Q80 56 0 100Q-80 56 -81 -10V-62Z" stroke-opacity=".35"/>
+<text y="18" text-anchor="middle" font-family="Arial" font-size="78" font-weight="900" fill="#effffc" stroke="none" letter-spacing="-5">D<tspan fill="#51f8be">C</tspan></text><path d="M-31 40H31M-17 48H17" stroke-width="3"/></svg><figcaption class="status"><span>●</span> Open to entry-level roles</figcaption></figure></section></div>
+<div class="stats"><div><b>03</b>Lab write-ups</div><div><b>MCA</b>Class of 2026</div><div><b>Nagpur</b>Open to relocation</div></div>
+<section id="about"><div><small>Profile</small><h2>About me</h2></div><div><p>I’m an MCA graduate from JD College of Engineering &amp; Management in Nagpur. I built my own DVWA lab on Kali Linux using Apache, MariaDB and PHP.</p><p>I enjoy tracing a request from the browser to the server. In one guestbook exercise, reloading the page helped me distinguish a stored script from one that ran only in the immediate response.</p></div></section>
+<section id="skills"><small>Skills</small><h2>Technical toolkit</h2><div class="cards"><article><b>&lt;/&gt; · 01</b><h3>Web security</h3><p>Burp Proxy and Repeater, cross-site scripting, SQL injection, access control and session testing in labs.</p></article><article><b>~$ · 02</b><h3>Linux &amp; networks</h3><p>Kali Linux, Ubuntu, Nmap, TCP/IP, DNS, file permissions, service management and log analysis.</p></article><article><b>[ ] · 03</b><h3>Assessment</h3><p>OWASP Top 10, basic Nessus assessments, introductory CVSS scoring and writing remediation notes.</p></article></div></section>
+<section id="work"><small>Projects</small><h2>Web security labs</h2><details><summary><b>01</b>Stored and reflected XSS<em>DVWA · Burp Suite</em></summary><p>In my local DVWA guestbook, I used Burp Repeater to check how the application returned a saved message. The browser ran the script again when I reloaded the page. In the reflected XSS exercise, the script ran in the immediate response.</p><p><b>Why it matters</b><br>A saved message could affect later visitors. I would encode the message for its HTML context and check that the browser displays it as plain text after a reload.</p></details><details><summary><b>02</b>Directory listing<em>OWASP Juice Shop</em></summary><p>I reviewed a directory response in Burp Suite and saw a list of filenames, including backup files. The listing confirmed that filenames were visible. It did not establish whether anyone could download the backups.</p><p>I would disable unnecessary directory listings and keep private backups outside the public web directory.</p></details><details><summary><b>03</b>Login error messages<em>PortSwigger Web Security Academy</em></summary><p>In a training lab, I compared two failed sign-ins. The application distinguished an unknown username from an incorrect password. That difference revealed whether an account existed.</p><p>I would use the same public error message for both failures and keep the specific reason in restricted logs.</p></details></section>
+<section id="certifications"><div><small>Credentials</small><h2>Certifications</h2></div><article><b>CISCO NETWORKING ACADEMY</b><h3>Introduction to Cybersecurity</h3><p>December 2026</p></article></section>
+<section id="contact"><small>Available for internships and entry-level VAPT roles</small><h2>Get in touch</h2><div class="links"><a class="btn" href="mailto:dc3167744@gmail.com">dc3167744@gmail.com ↗</a><a class="outline" href="https://github.com/DhirajGit-20">GitHub ↗</a></div></section></main><footer>Dhiraj Choudhari · Nagpur, India<a href="#top">Back to top ↑</a></footer><script>(()=>{
+const c=document.querySelector('#rain'),g=c.getContext('2d'),btn=document.querySelector('#motion'),media=matchMedia('(prefers-reduced-motion: reduce)')
+let running=!media.matches,w,h,streams=[],timer
+const glyph='01ABCDEF0123456789$#{}<>/;:'
+const pick=()=>glyph[Math.floor(Math.random()*glyph.length)]
+function setup(){
+ w=innerWidth;h=innerHeight
+ const d=Math.min(devicePixelRatio||1,1.5)
+ c.width=w*d;c.height=h*d;g.setTransform(d,0,0,d,0,0)
+ g.font='13px Consolas,monospace'
+ streams=Array.from({length:Math.ceil(w/23)},(_,i)=>({x:6+i*23,y:Math.random()*(h+410),speed:1+Math.random()*3,chars:Array.from({length:9+Math.floor(Math.random()*16)},pick)}))
+ draw(false)
+}
+let frame=0
+const commands=['whoami','ls -lah','ip addr show','uname -a','pwd','df -h','free -m','uptime','cat /etc/os-release','ip route','systemctl status nginx','tail /var/log/syslog']
+function terminal(){
+ g.save()
+ g.font='bold 14px Consolas, monospace'
+ const rows=Math.max(2,Math.floor(h/(w<650?240:165)))
+ for(let i=0;i<rows;i++){
+ const time=frame+73*i+48, step=time%144
+ const cmd=commands[(i*5+Math.floor(time/144))%commands.length]
+ const prefix=w<600?'$ ':'kali:~$ '
+ const label=prefix+cmd.slice(0,Math.floor(step/2))+(step%16<8?'_':'')
+ const width=g.measureText(prefix+cmd+'_').width
+ const x=i%2?Math.max(8,w-width-18):18,y=(i+.56)*h/rows
+ g.globalAlpha=Math.min(1,step/10,(144-step)/22)
+ g.fillStyle='#04130deb'
+ g.fillRect(x-5,y-16,width+10,23)
+ g.fillStyle=w<650?'#3ab66e':'#38ce78'
+ g.fillText(label,x,y)
+ }
+ g.restore()
+}
+function draw(move){
+ if(move)frame++
+ g.clearRect(0,0,w,h)
+ for(const s of streams){
+ if(move){s.y=(s.y+s.speed)%(h+410);if(Math.random()<.18)s.chars[Math.floor(Math.random()*s.chars.length)]=pick()}
+ const opacity=.17+.55*Math.pow(Math.abs(2*s.x/w-1),3)
+ s.chars.forEach((v,i)=>{
+ const y=Math.floor(s.y/17)*17-i*17
+ if(y<0||y>h+16)return
+ g.globalAlpha=opacity*(1-i/s.chars.length)
+ g.fillStyle=i?'#20ef70':'#95ffba'
+ g.fillText(v,s.x,y)
+ })
+ }
+ terminal()
+}
+function update(){
+ clearInterval(timer)
+ if(running&&!document.hidden)timer=setInterval(()=>draw(true),60)
+ btn.textContent=running?'Ⅱ Pause rain':'▶ Play rain'
+}
+btn.onclick=()=>{running=!running;update()}
+media.onchange=()=>{running=!media.matches;update()}
+document.addEventListener('visibilitychange',update)
+window.addEventListener('resize',setup)
+setup();update()
+})()</script></body></html>
